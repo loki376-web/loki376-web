@@ -33,16 +33,6 @@
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,sklearn,sqlite,postgres,docker,linux,git,github&perline=8&theme=light" />
     <img alt="Backend, ML and Infrastructure" src="https://skillicons.dev/icons?i=fastapi,sklearn,sqlite,postgres,docker,linux,git,github&perline=8&theme=dark" />
   </picture>
-  <br/><br/>
-  <sub><strong>Currently Learning</strong></sub>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring&theme=light" />
-    <img alt="Spring Boot" height="36" src="https://skillicons.dev/icons?i=spring&theme=dark" />
-  </picture>
-  <br/>
-  <sub>Spring Boot</sub>
 </div>
 
 <br/>
