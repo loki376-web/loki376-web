@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="72" viewBox="0 0 920 72" fill="none">
+  <defs>
+    <linearGradient id="fw1-light" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.12" />
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.12" />
+    </linearGradient>
+    <linearGradient id="fw2-light" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.08" />
+    </linearGradient>
+    <clipPath id="fclip-light">
+      <rect width="920" height="72" rx="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fclip-light)">
+    <path fill="url(#fw1-light)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="
+          M0,26 C230,8 460,44 690,26 C805,17 865,24 920,28 L920,72 L0,72 Z;
+          M0,30 C230,44 460,10 690,30 C805,40 865,20 920,24 L920,72 L0,72 Z;
+          M0,26 C230,8 460,44 690,26 C805,17 865,24 920,28 L920,72 L0,72 Z" />
+    </path>
+    <path fill="url(#fw2-light)">
+      <animate attributeName="d" dur="12s" repeatCount="indefinite"
+        values="
+          M0,38 C240,52 480,18 720,38 C820,46 870,32 920,36 L920,72 L0,72 Z;
+          M0,34 C240,18 480,50 720,32 C820,24 870,44 920,38 L920,72 L0,72 Z;
+          M0,38 C240,52 480,18 720,38 C820,46 870,32 920,36 L920,72 L0,72 Z" />
+    </path>
+    <text x="460" y="50" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Lokesh Ullangula  ·  github.com/loki376-web  ·  Built with craft &amp; clarity</text>
+  </g>
+</svg>
