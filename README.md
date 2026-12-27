@@ -93,9 +93,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=loki376-web&show_icons=true&hide_rank=true&count_private=false&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&text_color=CBD5E1&icon_color=818CF8&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=loki376-web&show_icons=true&hide_rank=true&count_private=false&bg_color=FFFFFF&border_color=E2E8F0&title_color=0284C7&text_color=334155&icon_color=4F46E5&border_radius=12" />
-    <img alt="GitHub Stats" height="170" src="https://github-readme-stats.vercel.app/api?username=loki376-web&show_icons=true&hide_rank=true&count_private=false&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&text_color=CBD5E1&icon_color=818CF8&border_radius=12" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loki376-web/loki376-web/output/github-stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/loki376-web/loki376-web/output/github-stats-light.svg" />
+    <img alt="GitHub Stats" height="170" src="https://raw.githubusercontent.com/loki376-web/loki376-web/output/github-stats-dark.svg" />
   </picture>
   &nbsp;
   <picture>
